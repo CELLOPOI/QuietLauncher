@@ -40,6 +40,6 @@ Set-Location QuietLauncher
 
 这是独立维护的二次开发项目。感谢 [Lawnchair](https://github.com/LawnchairLauncher/lawnchair)、[SystemUI 库](https://github.com/LawnchairLauncher/platform_frameworks_libs_systemui/tree/bc16c1f989b304dac8f1c9b93f388e90309b888b) 和 [AOSP Launcher3](https://android.googlesource.com/platform/packages/apps/Launcher3/) 的贡献者。
 
-QuietLauncher 的原创代码、文档和修改部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。这份许可排除 Anthropic 及条款定义的相关方，属于源码可用许可，不符合 [OSI 开源定义第 5 条](https://opensource.org/osd)。独立开发者可按第 2(c) 条为自己的项目选择工具。
+QuietLauncher 的原创代码、文档和修改部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
 
 上游代码保留 [Apache 2.0](launcher/LICENSE.txt) 等原有许可。第三方组件和字体分别遵循各自的许可。具体范围、上游版本和署名见 [NOTICE](NOTICE)。
