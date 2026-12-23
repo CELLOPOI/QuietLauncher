@@ -1,0 +1,22 @@
+// 仅在显式使用 -Mirrors 的构建中添加镜像，Gradle 用户配置保持原状。
+beforeSettings { s ->
+    s.pluginManagement.repositories {
+        maven { url = 'https://maven.aliyun.com/repository/google'
+            content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]google[.]testing.*' }
+        }
+        maven { url = 'https://maven.aliyun.com/repository/central' }
+        maven { url = 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url = 'https://repo.huaweicloud.com/repository/maven/' }
+    }
+    s.dependencyResolutionManagement.repositories {
+        maven {
+            url = new File(s.settingsDir, '../.gradle/quiet-maven')
+            content { includeGroup 'com.github.ChickenHook' }
+        }
+        maven { url = 'https://maven.aliyun.com/repository/google'
+            content { includeGroupByRegex 'com[.]android.*'; includeGroupByRegex 'androidx.*'; includeGroupByRegex 'com[.]google.*' }
+        }
+        maven { url = 'https://maven.aliyun.com/repository/central' }
+        maven { url = 'https://repo.huaweicloud.com/repository/maven/' }
+    }
+}

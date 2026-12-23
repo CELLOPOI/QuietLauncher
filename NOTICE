@@ -1,0 +1,53 @@
+QuietLauncher
+Copyright (c) 2026 CELLOPOI
+
+License scope
+-------------
+The Work under the MIT + NO CLAUDE License (MITNC-1.0) in LICENSE consists
+of CELLOPOI's original QuietLauncher code, resources, documentation, tests,
+build tools and original contributions to modified files. It does not
+include pre-existing upstream or third-party material. Copies and derivative
+works containing the covered material must preserve the notices and the
+exclusion as specified in LICENSE.
+
+Upstream sources
+----------------
+QuietLauncher is an independent derivative of Lawnchair 16 and AOSP Launcher3.
+It is not an official build of or endorsed by either project.
+
+Copyright (c) 2005-2008, The Android Open Source Project
+Copyright (c) 2024, Lawnchair
+Additional copyrights are retained in individual files.
+
+Lawnchair 16
+https://github.com/LawnchairLauncher/lawnchair/tree/bb26b7190ea40cc663a8e8f404b4d64bc2fa44fc
+SystemUI libraries
+https://github.com/LawnchairLauncher/platform_frameworks_libs_systemui/tree/bc16c1f989b304dac8f1c9b93f388e90309b888b
+
+The upstream portions in launcher/ and quiet/AndroidManifest.xml retain
+their original licenses, primarily Apache License 2.0 (launcher/LICENSE.txt).
+Changes are marked in the affected files. They include the build and app
+identity, manifest, workspace layout, folders, widgets, icon handling, app
+drawer, search, settings and the removal of unused upstream integrations.
+Only the source sets and resources needed for this build are included.
+No trademark rights are granted by this notice.
+
+Other notices
+-------------
+- Keelar calculator code: Copyright (c) 2018 Keelar, MIT License.
+  launcher/lawnchair/src/app/lawnchair/search/algorithms/data/calculator/LICENSE
+- Google Sans Flex: Copyright 2015 Google LLC. All Rights Reserved.
+  SIL Open Font License 1.1, licenses/GoogleSansFlex-OFL.txt.
+- Gradle Wrapper: Gradle contributors, Apache License 2.0.
+- libsu 6.0.0: Apache License 2.0, https://github.com/topjohnwu/libsu
+- Additional dependency notices for HiddenApiRefinePlugin, ColorKt,
+  Protocol Buffers and Opto: licenses/Dependencies.txt.
+- Additional upstream notices: launcher/lawnchair/assets/license.html.
+- Framework and SystemUI JARs are fetched separately from the pinned
+  Lawnchair revision. Third-party dependencies keep their own licenses.
+  The generated dependency report is bundled as assets/licenses.json.
+
+In built APKs the license texts above are copied to assets/notices/ as
+LICENSE, Lawnchair-Apache-2.0.txt, Calculator-MIT.txt, GoogleSansFlex-OFL.txt
+and Dependencies.txt.
+The upstream HTML notice is available as assets/license.html.

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quiet_local_search_widget">搜索应用</string>
+    <string name="quiet_local_search_description">轻点搜索本机应用</string>
+</resources>
